@@ -10,8 +10,9 @@ View your app in AI Studio: https://ai.studio/apps/drive/1QFst7f33AorT3m1K9InsNv
 
 ## Deploy to GitHub Pages
 
-Pushing to `main` builds and deploys the app to https://abubakrmalik9889-commits.github.io/resumeflux/.
-The first deployment may require enabling GitHub Pages with **GitHub Actions** as the build and deployment source in the repository's Pages settings.
+A prebuilt static site is available on the `gh-pages` branch. To publish it without GitHub Actions, open **Settings → Pages**, choose **Deploy from a branch**, select `gh-pages` and `/(root)`, then save.
+
+To deploy automatically on pushes to `main`, enable GitHub Actions and choose **GitHub Actions** as the Pages source. The workflow in `.github/workflows/deploy.yml` builds and deploys the app. Actions are currently disabled for this account, so the workflow cannot run until they are enabled.
 
 The static Pages deployment does not include a Gemini API key. Gemini-powered features require a server-side API proxy; do not add a Gemini key to the workflow, since Vite embeds client-side environment variables in public assets.
 
